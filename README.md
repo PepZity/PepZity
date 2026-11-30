@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `30 Nov 2026` [Solved GFG: Adding Ones today](https://github.com/PepZity/DSA/commit/dc426a9bd3d7f5da22e8297a17ddaf58b7fc56ff)
+- `30 Nov 2026` [Solved question 287 today](https://github.com/PepZity/DSA/commit/181385216b44b639e21ce237651156633af5d926)
 - `29 Nov 2026` [Solved GFG: Adding Array Elements today](https://github.com/PepZity/DSA/commit/e4452ce85b79b46aa8868af4950818cd62385a7a)
 - `29 Nov 2026` [Solved question 268 today](https://github.com/PepZity/DSA/commit/8289a8f37280f638825dcd097abcc898fd7e8ec0)
 - `28 Nov 2026` [Solved GFG: Account Merge today](https://github.com/PepZity/DSA/commit/8115d76854f0a225dda9312261219464b17c8540)
-- `28 Nov 2026` [Solved question 234 today](https://github.com/PepZity/DSA/commit/1db55fc5de53f883646603f047544b057be7005f)
-- `27 Nov 2026` [Solved GFG: Absolute difference divisible by K today](https://github.com/PepZity/DSA/commit/cc5a664cc0018aafcb289092d9032d391013e49a)
 <!--ACTIVITY_END-->
 
 ---
