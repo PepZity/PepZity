@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `09 Dec 2026` [Solved GFG: Akku and Binary Numbers today](https://github.com/PepZity/DSA/commit/8e879b4d62ef0ede8969b03e74220c609a6f2517)
+- `09 Dec 2026` [Solved question 804 today](https://github.com/PepZity/DSA/commit/525cd44517503a4677da4221179b58bfe11f6ace)
 - `08 Dec 2026` [Solved GFG: Aggressive Cows today](https://github.com/PepZity/DSA/commit/590cd811c37301f06b39dea3651f7da268716a30)
 - `08 Dec 2026` [Solved question 771 today](https://github.com/PepZity/DSA/commit/c3065f4128402f80ec7775a4732865452954d634)
 - `07 Dec 2026` [Solved GFG: Adventure in a Maze today](https://github.com/PepZity/DSA/commit/9099d3eb212d07d83a88a7f5d7f7801479f44004)
-- `07 Dec 2026` [Solved question 739 today](https://github.com/PepZity/DSA/commit/b27bec7c1a95a3666c5aa2e19e8d9eb5e5d6b3c4)
-- `06 Dec 2026` [Solved GFG: Add two numbers represented by linked lists today](https://github.com/PepZity/DSA/commit/7d8df36a893273978de8ff4d1f36f948627330ff)
 <!--ACTIVITY_END-->
 
 ---
