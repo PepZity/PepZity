@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `12 Dec 2026` [Solved GFG: Allocate minimum number of pages today](https://github.com/PepZity/DSA/commit/e05d2af08f735299f27d9147f17629df984a23ae)
+- `12 Dec 2026` [Solved question 901 today](https://github.com/PepZity/DSA/commit/36a09ea4731402696c983ed69ce90994f0a221f8)
 - `11 Dec 2026` [Solved GFG: Alien Dictionary today](https://github.com/PepZity/DSA/commit/45b46c70baa7640d63bbae04cb97b365dd8bf7fe)
 - `11 Dec 2026` [Solved question 888 today](https://github.com/PepZity/DSA/commit/9563829be0be926426f3ce0bb3c414d3b0dc3a49)
 - `10 Dec 2026` [Solved GFG: Alex Travelling today](https://github.com/PepZity/DSA/commit/ac88d417572a9a56a3822edb9cb23b8e25422b1d)
-- `10 Dec 2026` [Solved question 876 today](https://github.com/PepZity/DSA/commit/6efe6050f0343cbef40b95ba5f77a2fff6bf6036)
-- `09 Dec 2026` [Solved GFG: Akku and Binary Numbers today](https://github.com/PepZity/DSA/commit/8e879b4d62ef0ede8969b03e74220c609a6f2517)
 <!--ACTIVITY_END-->
 
 ---
