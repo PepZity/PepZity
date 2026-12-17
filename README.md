@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `17 Dec 2026` [Solved GFG: Anagram Palindrome today](https://github.com/PepZity/DSA/commit/228bdc3deb9501b3d454ddbf93ce86e047f7f4b0)
+- `17 Dec 2026` [Solved question 1051 today](https://github.com/PepZity/DSA/commit/95a920686807ee68a714396176ebed049187c0cf)
 - `16 Dec 2026` [Solved GFG: Anagram today](https://github.com/PepZity/DSA/commit/74e8e39512b6346137f4ee34a8513c278d85e9ac)
 - `16 Dec 2026` [Solved question 977 today](https://github.com/PepZity/DSA/commit/37e8c63766b970e295b95205dfb795c58f0faf35)
 - `16 Dec 2026` [Solved GFG: Alternate positive and negative numbers today](https://github.com/PepZity/DSA/commit/68c61587322a340879129a782f0d807ab83f5463)
-- `16 Dec 2026` [Solved question 961 today](https://github.com/PepZity/DSA/commit/1fd5ec88ef9cd5f30efa04bce234d238cdb83022)
-- `14 Dec 2026` [Solved GFG: Alternate Vowel and Consonant String today](https://github.com/PepZity/DSA/commit/ece232baa414f6f6a52968245f6038e400958223)
 <!--ACTIVITY_END-->
 
 ---
