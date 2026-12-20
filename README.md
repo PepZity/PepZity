@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `20 Dec 2026` [Solved GFG: Ancestors in Binary Tree today](https://github.com/PepZity/DSA/commit/198639770df257aed83d3712dd124604c6d15ceb)
+- `20 Dec 2026` [Solved question 1351 today](https://github.com/PepZity/DSA/commit/04a293ebe1013f9631987f3b9264d2940cc4489c)
 - `19 Dec 2026` [Solved GFG: Anagram Strings today](https://github.com/PepZity/DSA/commit/a0f55c723f640c248903e8442f4fc47ca3a69107)
 - `19 Dec 2026` [Solved question 1337 today](https://github.com/PepZity/DSA/commit/6e5b2a285a5617778fbd01abba485d784f55d295)
 - `18 Dec 2026` [Solved GFG: Anagram Palindrome1 today](https://github.com/PepZity/DSA/commit/c79fbe8211778fc096098bceee0319b1dc4c854c)
-- `18 Dec 2026` [Solved question 1207 today](https://github.com/PepZity/DSA/commit/091f3b38dccb8b5a8d7042a7634e004e8ce634c1)
-- `17 Dec 2026` [Solved GFG: Anagram Palindrome today](https://github.com/PepZity/DSA/commit/228bdc3deb9501b3d454ddbf93ce86e047f7f4b0)
 <!--ACTIVITY_END-->
 
 ---
