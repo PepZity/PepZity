@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `26 Dec 2026` [Solved GFG: Arithmetic Number1 today](https://github.com/PepZity/DSA/commit/35152d98f9ce88cb5e5338faaded7689250cac7c)
+- `26 Dec 2026` [Solved question 1436 today](https://github.com/PepZity/DSA/commit/dd6c18df5cba3518c4798d4b96485a01a140fcd4)
 - `25 Dec 2026` [Solved GFG: Arithmetic Number today](https://github.com/PepZity/DSA/commit/205f508723b029d841769e1152ca139981042b46)
 - `25 Dec 2026` [Solved question 1406 today](https://github.com/PepZity/DSA/commit/0bed1069f3639146457a4993fb277ec43044a484)
 - `24 Dec 2026` [Solved GFG: Apple Sequences today](https://github.com/PepZity/DSA/commit/f417c6b2bff33b121802e34b502a470a62b9063f)
-- `24 Dec 2026` [Solved question 1385 today](https://github.com/PepZity/DSA/commit/c408b137550bed40a063976a32a62800c93d19a9)
-- `23 Dec 2026` [Solved GFG: Anti Diagonal Traversal of Matrix today](https://github.com/PepZity/DSA/commit/2e6e26a8f9f6518bd5aed30da8a4e7a6ea2f8a63)
 <!--ACTIVITY_END-->
 
 ---
