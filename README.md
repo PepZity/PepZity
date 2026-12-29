@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `29 Dec 2026` [Solved GFG: Arranging the array today](https://github.com/PepZity/DSA/commit/244a5ffbc807f46aa39e28c6df06a8c68d0e5810)
+- `29 Dec 2026` [Solved question 1464 today](https://github.com/PepZity/DSA/commit/39fdcfd018dac46a8e0b3591f4c00d3c5b9948f8)
 - `27 Dec 2026` [Solved GFG: Armstrong Numbers today](https://github.com/PepZity/DSA/commit/7b630b941bd5f73e238e39ef9f84d5cfda71f6e3)
 - `27 Dec 2026` [Solved question 1438 today](https://github.com/PepZity/DSA/commit/acc4bc7d3f0f2a1466e76a067624d2c56acd412f)
 - `26 Dec 2026` [Solved GFG: Arithmetic Number1 today](https://github.com/PepZity/DSA/commit/35152d98f9ce88cb5e5338faaded7689250cac7c)
-- `26 Dec 2026` [Solved question 1436 today](https://github.com/PepZity/DSA/commit/dd6c18df5cba3518c4798d4b96485a01a140fcd4)
-- `25 Dec 2026` [Solved GFG: Arithmetic Number today](https://github.com/PepZity/DSA/commit/205f508723b029d841769e1152ca139981042b46)
 <!--ACTIVITY_END-->
 
 ---
