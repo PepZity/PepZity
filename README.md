@@ -43,11 +43,11 @@ One problem a day, published automatically to GitHub.
 <!--ACTIVITY_START-->
 **Latest commits in the DSA challenge**
 
+- `01 Jan 2027` [Solved GFG: Array Partition today](https://github.com/PepZity/DSA/commit/0dcc7600b06f5308193a4928d3bbdd58a7d556b3)
+- `01 Jan 2027` [Solved question 1652 today](https://github.com/PepZity/DSA/commit/fb6860303040fde3ec713c5b29a1db12c092af5e)
 - `31 Dec 2026` [Solved GFG: Array Pair Sum Divisibility Problem today](https://github.com/PepZity/DSA/commit/c7031a2e7d46d19aa7e3806eeaeb834c7d41ec10)
 - `31 Dec 2026` [Solved question 1636 today](https://github.com/PepZity/DSA/commit/4809237896c346db6a25ba05e4b1009eb6fc2a2f)
 - `30 Dec 2026` [Solved GFG: Array Operations today](https://github.com/PepZity/DSA/commit/e8d26f0e53088db4ec343a33962394c2c9c49344)
-- `30 Dec 2026` [Solved question 1512 today](https://github.com/PepZity/DSA/commit/a0d74045bc1bda9a0ab05e58c85efff72483698c)
-- `29 Dec 2026` [Solved GFG: Arranging the array1 today](https://github.com/PepZity/DSA/commit/bb4ae25115f4a74f45d5d9b3f0f0cbac32399036)
 <!--ACTIVITY_END-->
 
 ---
